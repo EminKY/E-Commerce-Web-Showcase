@@ -1,4 +1,4 @@
-E-Ticaret Platformu
+## E-Ticaret Platformu
 Beymex, bilgisayar donanımı ve güvenlik çözümleri satışı odaklı, modern, güvenli ve kapsamlı bir e-ticaret platformudur. Bu proje, hem son kullanıcı deneyimini hem de yönetici kontrolünü uçtan uca kapsayan bir yapıya sahiptir.
 
 🌟 Öne Çıkan Özellikler
