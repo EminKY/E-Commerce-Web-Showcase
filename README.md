@@ -23,3 +23,15 @@ Admin Kontrolü: Tam fonksiyonel "Yönetim Paneli" sayesinde, kod bilgisine ihti
 Kullanıcı Deneyimi: 7/24 destek hattı, kolay iade süreçleri ve hızlı teslimat gibi modern e-ticaret gereklilikleri entegre edilmiştir.
 
 ## 📸 Proje Ekran Görüntüleri
+
+![Sistem Ayarları](screenshots/menu.png)
+![Sistem Ayarları](screenshots/sepet.png)
+![Sistem Ayarları](screenshots/sepet-large.png)
+![Sistem Ayarları](screenshots/ödeme.png)
+![Sistem Ayarları](screenshots/ödeme2.png)
+![Sistem Ayarları](screenshots/iziyco-cart.png)
+![Sistem Ayarları](screenshots/admin-2fa.png)
+![Sistem Ayarları](screenshots/admin-panel.png)
+![Sistem Ayarları](screenshots/admin-panel2.png)
+![Sistem Ayarları](screenshots/admin-panel3.png)
+![Sistem Ayarları](screenshots/panel.png)
