@@ -35,3 +35,9 @@ Kullanıcı Deneyimi: 7/24 destek hattı, kolay iade süreçleri ve hızlı tesl
 ![Sistem Ayarları](screenshots/admin-panel2.png)
 ![Sistem Ayarları](screenshots/admin-panel3.png)
 ![Sistem Ayarları](screenshots/panel.png)
+
+
+## Geliştirici
+Emin Kaya
+
+GitHub: @EminKY
